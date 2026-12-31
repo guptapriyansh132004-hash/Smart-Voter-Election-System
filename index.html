@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Voter Election System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="brand">🗳️ <span>Smart <b>Voter</b><small>Election System</small></span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#candidates">Candidates</a>
+    <a href="#results">Results</a>
+    <a href="#about">About</a>
+  </nav>
+  <button class="admin" onclick="adminLogin()">🔐 Admin Login</button>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">DEMO ELECTION PORTAL</span>
+    <h1>Your Vote<br><span>Our Democracy</span></h1>
+    <h3>Vote for a Better Tomorrow</h3>
+    <p>Be a responsible citizen. Participate in the election<br>
+    and help build a stronger democracy.</p>
+    <button class="primary" onclick="scrollToCandidates()">🗳️ Vote Now →</button>
+  </div>
+  <div class="hero-art">
+    <div class="chakra">☸</div>
+    <div class="vote-hand">☝️</div>
+    <div class="tricolor"></div>
+    <div class="india">🇮🇳</div>
+  </div>
+</section>
+
+<section class="section" id="candidates">
+  <h2>⭐ Our Candidates ⭐</h2>
+  <div class="candidate-grid" id="candidateGrid"></div>
+</section>
+
+<section class="dashboard">
+  <div class="panel registration">
+    <h2>👤 Voter Registration</h2>
+    <p>Register to participate in our demo election.</p>
+    <input id="voterName" placeholder="Enter your full name">
+    <input id="voterId" placeholder="Create demo voter ID">
+    <button class="primary" onclick="registerVoter()">Register Now →</button>
+    <p class="note">Demo only. Do not enter real voter or personal information.</p>
+  </div>
+
+  <div class="panel results" id="results">
+    <h2>📊 Election Results</h2>
+    <div class="chart-area">
+      <canvas id="resultChart" width="220" height="220"></canvas>
+      <div id="resultLegend"></div>
+    </div>
+    <p class="note">Demo votes only • Results update locally</p>
+  </div>
+
+  <div class="panel features" id="about">
+    <h2>⭐ Key Features</h2>
+    <p>✅ Easy Demo Registration</p>
+    <p>✅ Candidate Information</p>
+    <p>✅ Interactive Vote Casting</p>
+    <p>✅ Live Demo Results</p>
+    <p>✅ Responsive Website Design</p>
+    <div class="vote-box">🗳️<strong>VOTE</strong></div>
+  </div>
+</section>
+
+<footer>
+  <div>🗳️ Smart Voter Election System</div>
+  <p>Together for a Stronger Democracy</p>
+  <div>🇮🇳 Democracy • Participation • Future</div>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
